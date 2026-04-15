@@ -1,19 +1,49 @@
-# 🛡️ Allan-Warden-Bastion 
+# 🏯 Allan – Apprenti Développeur
 
-### "Loyal au Script, Protecteur du Code."
+「 La voie du code est celle de la discipline et de la persévérance. 」
 
-Bienvenue dans ma forteresse. Je suis un développeur en quête d'excellence, dédié à la création de solutions solides et à la protection de l'intégrité du code. 
+Bienvenue dans mon dojo numérique.
+
+Je suis en reconversion vers le développement web, engagé dans une quête d’amélioration continue.  
+Chaque ligne de code est un entraînement, chaque erreur une leçon.
+
+---
+
+## ⚔️ Ma Voie
+
+Comme le sabre du samouraï, mon code se doit d’être :
+- **Précis** : clair, lisible, structuré
+- **Efficace** : sans superflu, orienté solution
+- **Évolutif** : en constante amélioration
+
+Je développe actuellement mes compétences pour devenir développeur web et mobile.
 
 ---
 
-### ⚔️ Mes Valeurs de Chevalier
-* **Loyauté :** Fidèle aux bonnes pratiques et à la logique du projet.
-* **Défense :** Veiller à ce que chaque ligne de code soit sécurisée et efficace.
-* **Bastion :** Construire des architectures robustes et indestructibles.
+## 🛠️ Mon Entraînement
 
-### 🛠️ Ma Forge (Technologies)
-* **Langages :** En plein apprentissage... ⚙️
-* **Objectif :** Maîtriser l'art du développement chez **Ekode**.
+- HTML / CSS (fondations)
+- JavaScript (en progression)
+- Logique de programmation
+- Remise à niveau active
 
 ---
-*« Mon armure est mon rempart, ma lame est mon serment. »*
+
+## 🏹 Objectif
+
+Intégrer une formation chez Ekode et évoluer en alternance afin de maîtriser l’art du développement.
+
+---
+
+## 🧠 Philosophie
+
+« On ne gagne pas en un jour.  
+On progresse chaque jour. »
+
+---
+
+## 🔥 En cours
+
+- Travail sur mes bases en développement
+- Création de premiers projets
+- Construction de mon parcours de développeur
