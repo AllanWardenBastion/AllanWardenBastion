@@ -1,8 +1,8 @@
 # 🏯 ALLAN — Le début d'une aventure
 
-\<p>   \<i>「 La voie du code est celle de la discipline et de la persévérance. 」\</i> \</p>
+\<p align="center">   \<i>「 La voie du code est celle de la discipline et de la persévérance. 」\</i> \</p>
 
-\<p>   🎮 Passionné de jeux vidéo · 🇯🇵 Culture japonaise · 🐉 Culture chinoise · 🤖 Technologie \</p>
+\<p align="center">   🎮 Passionné de jeux vidéo · 🇯🇵 Culture japonaise · 🐉 Culture chinoise · 🤖 Technologie \</p>
 
 ---
 
@@ -132,8 +132,8 @@ Le développement Web représente le premier chapitre de cette aventure.
 
 ---
 
-\<p>
- \<b>⚔️ FIN DU PROLOGUE\</b>
+\<p align="center">
+&#x20; \<b>⚔️ FIN DU PROLOGUE\</b>
 
 \<i>L'aventure ne fait que commencer...\</i>
 
